@@ -1,2 +1,6 @@
 github.com/lor00x/goldap v0.0.0-20180618054307-a546dffdd1a3 h1:wIONC+HMNRqmWBjuMxhatuSzHaljStc4gjDeKycxy0A=
 github.com/lor00x/goldap v0.0.0-20180618054307-a546dffdd1a3/go.mod h1:37YR9jabpiIxsb8X9VCIx8qFOjTDIIrIHHODa8C4gz0=
+github.com/sususu98/goldap v0.0.0-20251224063643-5ce78790b00f h1:Y1cWDu+9D/ALZqtkg3j+eqLFRV381pWTzv3Fbgr/Fgg=
+github.com/sususu98/goldap v0.0.0-20251224063643-5ce78790b00f/go.mod h1:u3Ti5fHcGVipL16ZxpP1FWjaUv7w0W6ILjSnZEatJ54=
+github.com/vjeantet/ldapserver v1.0.1 h1:3z+TCXhwwDLJC3pZCNbuECPDqC2x1R7qQQbswB1Qwoc=
+github.com/vjeantet/ldapserver v1.0.1/go.mod h1:YvUqhu5vYhmbcLReMLrm/Tq3S7Yj43kSVFvvol6Lh6k=

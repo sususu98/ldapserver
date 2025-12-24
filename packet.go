@@ -5,7 +5,7 @@ import (
 	"errors"
 	"fmt"
 
-	ldap "github.com/lor00x/goldap/message"
+	ldap "github.com/sususu98/goldap/message"
 )
 
 type messagePacket struct {

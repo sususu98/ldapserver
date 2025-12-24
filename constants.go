@@ -1,6 +1,6 @@
 package ldapserver
 
-import ldap "github.com/lor00x/goldap/message"
+import ldap "github.com/sususu98/goldap/message"
 
 // LDAP Application Codes
 const (
